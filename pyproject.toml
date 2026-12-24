@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dafeiyu-offline-mock-check"
+version = "0.1.0"
+description = "离线预览与启动体检：环境/配置检查、离线 mock 回复与 CLI 演示的独立实现"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[tool.setuptools]
+py-modules = ["dafeiyu_offline_mock_check"]
